@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Jura:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Jura', sans-serif;
+    background-color: #FCE7DC;
+}
+
+h1, h2, h3 {
+    font-family: 'Jua', sans-serif;
+}
+
+/* Page Accueil */
+.accueil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+    justify-content: center;
+    gap: 16px;
+}
+
+.accueil h1 {
+    font-size: 32px;
+}
+
+.frigo-illustration {
+    width: 180px;
+}
+
+.accueil p {
+    color: #555;
+    max-width: 280px;
+}
+
+/* Bouton CTA (orange) */
+.bouton-cta {
+    background-color: #FF6B35;
+    color: white;
+    text-decoration: none;
+    padding: 16px 32px;
+    border-radius: 14px;
+    font-family: 'Jua', sans-serif;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Page Ajouter */
+.ajouter {
+    padding: 20px;
+    padding-bottom: 90px;
+}
+
+.ajouter h2 {
+    margin-bottom: 16px;
+}
+
+.ajouter input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #000;
+    margin-bottom: 12px;
+}
+
+.ajouter button {
+    background-color: #FF6B35;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-family: 'Jua', sans-serif;
+    font-weight: 600;
+}
+
+.liste-ingredients {
+    background-color: white;
+    border: 2px solid #000;
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.liste-ingredients p {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.ingredient-tag {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.ingredient-tag button {
+    background: none;
+    border: none;
+    color: #000;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+/* Grille de recettes */
+.recettes, .favoris {
+    padding: 20px;
+    padding-bottom: 90px;
+}
+
+.recettes h2, .favoris h2 {
+    margin-bottom: 16px;
+}
+
+.recette-card {
+    background-color: white;
+    border: 2px solid #000;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.recette-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+}
+
+.recette-card p {
+    padding: 10px;
+    font-weight: 600;
+}
+
+.recettes a, .favoris a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Page Détail recette */
+.recette-detail {
+    padding: 20px;
+    padding-bottom: 90px;
+}
+
+.recette-detail img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #000;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.recette-detail h2 {
+    margin-bottom: 8px;
+}
+
+.recette-detail h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.recette-detail button {
+    background-color: #FF6B35;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 12px 0;
+    font-family: 'Jua', sans-serif;
+}
+
+.recette-detail p {
+    background-color: white;
+    border: 2px solid #000;
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+/* Barre de navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: space-around;
+    padding: 16px 0;
+}
+
+.bottom-nav a {
+    color: white;
+    display: flex;
+}
